@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background-color: #f3f4f6;
+    color: #111827;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+/* Scrollbar sutil para listas largas de tareas */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 9999px;
+}
